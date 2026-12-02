@@ -4,32 +4,33 @@ Call with:
 ```
 Sort by key
 response = requests.post("http://localhost:5089/sort/key", json={
-    "items": [data],
-    "order": "ascending/descending"
+    "items": data,
+    "order": "asc/desc"
     }
 )
 
 Sort by trait
 response = requests.post("http://localhost:5089/sort/trait", json={
-    "items": [data],
+    "items": data,
     "trait": trait,
-    "order": "ascending/descending"
+    "order": "asc/desc"
     }
 )
 
 Sort by trait
 response = requests.post("http://localhost:5089/sort/trait", json={
-    "items": [data],
+    "items": data,
     "trait": trait,
-    "order": "ascending/descending"
+    "order": "asc/desc"
     }
 )
 
 Sort by custom
 response = requests.post("http://localhost:5089/sort/custom", json={
-    "items": [data],
+    "items": data,
     "trait": trait,
-    "order": [customOrder]"
+    "order": "asc/desc",
+    "customOrder": [customOrder]
     }
 )
 
