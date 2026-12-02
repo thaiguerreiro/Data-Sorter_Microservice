@@ -140,4 +140,4 @@ def customSort():
 
 
 if __name__ == '__main__':
-    app.run(port=5089, debug=True)
+    app.run(port=5089)
