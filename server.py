@@ -1,6 +1,8 @@
 from flask import Flask, request, jsonify
+import logging
 
 
+logging.getLogger('werkzeug').setLevel(logging.ERROR)
 app = Flask(__name__)
 
 
