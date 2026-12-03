@@ -17,14 +17,6 @@ response = requests.post("http://localhost:5089/sort/trait", json={
     }
 )
 
-Sort by trait
-response = requests.post("http://localhost:5089/sort/trait", json={
-    "items": data,
-    "trait": trait,
-    "order": "asc/desc"
-    }
-)
-
 Sort by custom
 response = requests.post("http://localhost:5089/sort/custom", json={
     "items": data,
